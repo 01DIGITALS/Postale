@@ -1,0 +1,11 @@
+/build/
+/build-*/
+/.cache/
+/.qt/
+/.vscode/
+/.idea/
+*.user
+*.autosave
+compile_commands.json
+CTestTestfile.cmake
+Testing/

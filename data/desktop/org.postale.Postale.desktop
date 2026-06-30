@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Postale
+GenericName=Email Client
+GenericName[it]=Client di posta elettronica
+Comment=Scenic email client for Linux
+Comment[it]=Client email scenografico per Linux
+Exec=postale %u
+Icon=org.postale.Postale
+Terminal=false
+Categories=Network;Email;
+Keywords=mail;email;imap;smtp;
+MimeType=x-scheme-handler/mailto;
+StartupNotify=true

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.postale.Postale</id>
+  <name>Postale</name>
+  <summary>Client email scenografico per Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="org.postale">
+    <name>Postale contributors</name>
+  </developer>
+  <description>
+    <p>
+      Postale combina le funzioni tradizionali della posta elettronica con
+      temi, carta da lettera digitale, notifiche animate e personalizzazione
+      visiva.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.postale.Postale.desktop</launchable>
+  <provides>
+    <binary>postale</binary>
+  </provides>
+  <categories>
+    <category>Network</category>
+    <category>Email</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-06-29">
+      <description>
+        <p>Fondamenta del progetto e prima shell desktop.</p>
+      </description>
+    </release>
+  </releases>
+</component>
